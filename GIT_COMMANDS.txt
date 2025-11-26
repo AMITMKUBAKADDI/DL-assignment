@@ -1,0 +1,124 @@
+================================================================================
+GIT COMMANDS FOR SUBMISSION
+================================================================================
+
+STEP 1: INITIALIZE GIT REPOSITORY
+================================================================================
+
+git init
+
+
+STEP 2: ADD ALL FILES
+================================================================================
+
+git add .
+
+
+STEP 3: COMMIT FILES
+================================================================================
+
+git commit -m "Deep Learning Assignment: CNN (Fashion-MNIST) and RNN (Reuters)"
+
+
+STEP 4: CREATE GITHUB REPOSITORY
+================================================================================
+
+1. Go to: https://github.com/new
+2. Repository name: deep-learning-assignment (or your choice)
+3. Description: CNN and RNN implementations for Deep Learning Assignment
+4. Keep it Public
+5. DO NOT initialize with README (we already have one)
+6. Click "Create repository"
+
+
+STEP 5: CONNECT TO GITHUB
+================================================================================
+
+Replace YOUR_USERNAME and YOUR_REPO_NAME with your actual values:
+
+git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+git branch -M main
+git push -u origin main
+
+
+EXAMPLE:
+If your username is "john_doe" and repo is "dl-assignment":
+
+git remote add origin https://github.com/john_doe/dl-assignment.git
+git branch -M main
+git push -u origin main
+
+
+STEP 6: VERIFY
+================================================================================
+
+After pushing, visit your GitHub repository URL to verify all files are uploaded.
+
+
+================================================================================
+ALTERNATIVE: IF YOU ALREADY HAVE A REPO
+================================================================================
+
+If you already created a repository and need to push to it:
+
+git remote add origin YOUR_GITHUB_REPO_URL
+git branch -M main
+git push -u origin main --force
+
+
+================================================================================
+TROUBLESHOOTING
+================================================================================
+
+Problem: "git is not recognized"
+Solution: Install Git from https://git-scm.com/downloads
+
+Problem: Authentication failed
+Solution: Use GitHub Personal Access Token instead of password
+         Generate at: https://github.com/settings/tokens
+
+Problem: Remote already exists
+Solution: git remote remove origin
+         Then add again: git remote add origin YOUR_URL
+
+Problem: Branch name issues
+Solution: git branch -M main (renames current branch to main)
+
+
+================================================================================
+AFTER PUSHING TO GITHUB
+================================================================================
+
+1. Copy your GitHub repository URL
+2. Go to Google Colab: https://colab.research.google.com/
+3. Upload both .ipynb files
+4. Run all cells
+5. Export as PDF
+6. Submit:
+   - GitHub repository link
+   - Both PDF files
+
+
+================================================================================
+YOUR GITHUB LINK WILL LOOK LIKE:
+================================================================================
+
+https://github.com/YOUR_USERNAME/YOUR_REPO_NAME
+
+Example:
+https://github.com/john_doe/deep-learning-assignment
+
+
+================================================================================
+SUBMISSION DEADLINE
+================================================================================
+
+November 15th, 2025, 11:59 PM
+
+Make sure to submit:
+✓ GitHub repository link
+✓ CNN_Fashion_MNIST.pdf (from Colab)
+✓ RNN_Reuters_Classification.pdf (from Colab)
+
+
+================================================================================
